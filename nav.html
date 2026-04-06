@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: bolder;
+        }
+         nav{
+            height: 100px;
+            background-color: gold;
+            display:flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        #logoblock,#menublock{
+             height:100px;
+             width:400px;
+             display:flex;
+            justify-content: space-evenly;
+            align-items: center;
+            
+        }
+       
+
+        a{
+            background-color: gold;
+            text-decoration: none;
+
+        }
+        img{
+            height: 100px;
+            mix-blend-mode: multiply;
+            
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div id="logoblock">
+            <img src="data:image/webp;base64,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" alt="">
+        </div>
+        <div id="menublock">
+            <a href="">HOME</a>
+              <a href="">ABOUT</a>
+                 <a href="">PROFILE</a>
+                 <a href="">LOGIN</a>
+        </div>
+    </nav>
+    
+</body>
+</html>
